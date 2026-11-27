@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Gold Lens プライバシーポリシー</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main>
+  <p class="nav"><a href="./">Gold Lens</a> › プライバシーポリシー</p>
+  <h1>プライバシーポリシー</h1>
+  <p class="lead">Chrome / Edge 拡張機能「Gold Lens」（以下「本拡張機能」）での情報の取り扱いについて説明します。<br>最終更新日: 2026 年 11 月 27 日</p>
+
+  <section>
+    <h2>読み取る情報と使い道</h2>
+    <ul>
+      <li><b>選択した文字：</b>ページ上で選択した文字を読み取り、金額と通貨を判定して換算結果を表示します。パスワード欄の文字は読み取りません。</li>
+      <li><b>eBay の検索結果の価格：</b>www.ebay.com の検索結果で、商品の価格の文字を読み取り、円だけで表示されている価格の後ろに USD の目安を書き添えます。</li>
+    </ul>
+    <p>これらの処理はすべて、お使いのブラウザーの中だけで行います。読み取った文字やページの内容を、開発者や第三者のサーバーに送信することはありません。保存もしません。</p>
+  </section>
+
+  <section>
+    <h2>保存する情報</h2>
+    <ul>
+      <li><b>設定：</b>差し引く額・通貨表記のない金額の通貨・自動表示のオン／オフを、ブラウザーの拡張機能用ストレージ（<code>chrome.storage.sync</code>）に保存します。ブラウザーの同期をオンにしている場合は、ブラウザーの機能によって同じアカウントの別の端末にも同期されます。</li>
+      <li><b>為替レート：</b>最後に取得した為替レートを、ブラウザーの中（<code>chrome.storage.local</code>）に保存します。通信を減らすため 1 時間以内は保存したレートを使い、新しいレートを取得できないときの予備にも使います。</li>
+    </ul>
+    <p>拡張機能を削除すると、これらの情報も削除されます。</p>
+  </section>
+
+  <section>
+    <h2>外部との通信</h2>
+    <p>本拡張機能が行う外部との通信は、為替レートの取得のための <a href="https://frankfurter.dev">Frankfurter</a>（<code>https://api.frankfurter.dev</code>）へのリクエストだけです。このリクエストには、選択した文字・閲覧中のページ・設定などの情報は含まれません。通常のインターネット通信と同様に、IP アドレスやブラウザーの種類などは Frankfurter のサーバーに届きます。その取り扱いは Frankfurter の方針に従います。</p>
+  </section>
+
+  <section>
+    <h2>しないこと</h2>
+    <ul>
+      <li>個人を特定できる情報、閲覧履歴、入力した内容の収集</li>
+      <li>広告の表示、アクセス解析、トラッキング</li>
+      <li>情報の販売や第三者への提供</li>
+      <li>本拡張機能の目的（金額の換算と表示）以外への情報の利用</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>変更とお問い合わせ</h2>
+    <p>このポリシーを変更するときは、このページを更新し、最終更新日を改めます。ご質問は <a href="https://github.com/shnaka/gold-lens-site/issues">GitHub の Issues</a> からお寄せください。</p>
+  </section>
+
+  <section lang="en">
+    <h2>Summary in English</h2>
+    <p>Gold Lens reads the text you select on a page (never password fields) and, on www.ebay.com search results, the item prices shown on the page, in order to convert amounts and display estimates. All of this is processed locally in your browser; page content and selected text are never sent to the developer or any third party, and are not stored. Settings are saved in <code>chrome.storage.sync</code>, and the most recently fetched exchange rates are cached in <code>chrome.storage.local</code> (reused for up to one hour, and as a fallback when new rates cannot be fetched). The only network request is to <code>https://api.frankfurter.dev</code> to fetch exchange rates; it contains no user data. No analytics, advertising, tracking, or sale of data. Questions: <a href="https://github.com/shnaka/gold-lens-site/issues">GitHub Issues</a>. Last updated: November 27, 2026.</p>
+  </section>
+</main>
+</body>
+</html>

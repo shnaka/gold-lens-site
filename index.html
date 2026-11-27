@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Gold Lens — 外貨 → 円（差引）表示</title>
+<link rel="icon" href="icon128.png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main>
+  <header class="hero">
+    <img src="icon128.png" width="96" height="96" alt="">
+    <div>
+      <h1>Gold Lens</h1>
+      <p class="lead">選択した外貨の金額を、指定した USD を差し引いた日本円の目安に換算して表示する Chrome / Edge 拡張機能です。</p>
+    </div>
+  </header>
+
+  <section>
+    <h2>できること</h2>
+    <ul>
+      <li>外貨の金額（例: <code>202.09 AUD</code>・<code>A$1,234.50</code>・<code>£5.99</code>・<code>€12</code>・<code>US$40</code>）を選択すると、換算結果のパネルを自動で表示します。</li>
+      <li>差し引く額（初期値 40 USD）を引いた金額を、日本円・USD・元の通貨で表示します。</li>
+      <li>通貨は自動で判定します。パネルの AUD / GBP / USD / EUR / JPY ボタンで切り替えることもできます。</li>
+      <li>円の金額（<code>3,000円</code>・<code>¥3,000</code>・<code>JPY 3,000</code>）は USD に換算します。</li>
+      <li>eBay（www.ebay.com）の検索結果で、価格が円（JPY）だけで表示されているとき、価格の後ろに USD の目安を表示します。</li>
+      <li>右クリックメニュー「円に換算（差引）」や、ツールバーのアイコンから金額を入力して換算することもできます（PDF の明細など）。</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>よくある質問</h2>
+    <h3>パネルが表示されません</h3>
+    <p>自動で表示されるのは、選択が 40 文字以内で数字が 1 つ、かつ通貨の表記がある場合です（通貨の表記がなければ、<code>202.09</code> のような小数 2 桁の数字だけ）。表示されないときは、選択して右クリック →「円に換算（差引）」を使ってください。ブラウザーの PDF ビューアーでは自動表示されないので、右クリックメニューかツールバーのアイコンを使います。</p>
+    <h3>表示される金額は正確ですか</h3>
+    <p>各国の中央銀行などが公表する公式レート（<a href="https://frankfurter.dev">Frankfurter</a> から取得）による目安です。カード決済・両替・送金などで実際に適用されるレートや手数料とは異なります。</p>
+    <h3>eBay で USD が表示されません</h3>
+    <p>eBay がすでにドルの価格を表示している商品には添えません。また、eBay のページの作りが変わると表示されなくなることがあります。その場合は下の連絡先からお知らせください。</p>
+  </section>
+
+  <section>
+    <h2>サポート・お問い合わせ</h2>
+    <p>不具合の報告やご要望は <a href="https://github.com/shnaka/gold-lens-site/issues">GitHub の Issues</a> からお寄せください（GitHub のアカウントが必要です）。</p>
+    <p><a href="privacy.html">プライバシーポリシー</a></p>
+  </section>
+
+  <p class="note">eBay は eBay Inc. の商標です。本拡張機能は eBay Inc. とは関係ありません。</p>
+</main>
+</body>
+</html>
